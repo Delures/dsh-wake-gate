@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Wake Gate",
+    "description": "Auto-backgrounds long shell commands and wakes an idle session when a background job or subagent finishes. Batches completions, queues compact notices while busy, and limits consecutive auto-wakes.",
+    "detail": "docs/DETAIL.md"
+  }
+}

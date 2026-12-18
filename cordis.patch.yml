@@ -1,0 +1,14 @@
+# Wires the dsh-wake-gate plugin into the profile (an `insert` row).
+# To disable it: remove this insert block (or the whole file from the bundle), or
+# add `- id: wake-gate` with `disabled: true` to the profile's cordis.patch.yml.
+#
+# Defaults come from the Cordis Config schema in src/index.ts (every field is
+# volatile). Change them without editing YAML — on the plugin's own page in DSH
+# (Plugins → Wake Gate: the form sits right under the description).
+# Saving from the UI writes an override into the profile's cordis.patch.yml and
+# applies live. Fields: wakeOnComplete (all|marked|off), marker,
+# autoBackgroundAfterMs, maxConsecutiveWakes, batchWindowMs, tailLines,
+# maxOutputBytes, verbose.
+- insert:
+    - id: wake-gate
+      name: 'dsh-wake-gate'
